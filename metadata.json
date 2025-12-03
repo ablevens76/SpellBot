@@ -1,0 +1,5 @@
+{
+  "name": "Spell Bot",
+  "description": "A fantasy-themed chat interface with spell-sphere prompt shortcuts and a mana-based context window tracker.",
+  "requestFramePermissions": []
+}
